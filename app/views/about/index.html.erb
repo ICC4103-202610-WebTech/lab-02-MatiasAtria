@@ -1,0 +1,62 @@
+<main class="container py-5">
+    <section class="card shadow-lg border-0">
+        <div class="card-body p-4 p-md-5">
+            <h1 class="display-6 fw-bold mb-4">Personal Information</h1>
+
+            <ul class="list-group list-group-flush mb-4">
+                <li class="list-group-item bg-transparent text-light"><strong>Full Name:</strong> Matias Atria</li>
+                <li class="list-group-item bg-transparent text-light"><strong>Degree:</strong> Computer Science</li>
+                <li class="list-group-item bg-transparent text-light"><strong>Year of Admission:</strong> 2023</li>
+                <li class="list-group-item bg-transparent text-light">
+                    <strong>GitHub Link:</strong>
+                    <a class="link-info" href="https://github.com/MatiasAtria" target="_blank" rel="noopener">github.com/MatiasAtria</a>
+                </li>
+                <li class="list-group-item bg-transparent text-light">
+                    <strong>Personal Summary:</strong>
+                    I like everything related to computing, such as programming, the structure and operation of computers, and I really like Radiohead.
+                </li>
+            </ul>
+
+            <h2 class="h4 fw-semibold mb-3">Skills</h2>
+            <div class="table-responsive mb-4">
+                <table class="table table-striped table-bordered table-dark align-middle mb-0">
+                    <thead>
+                        <tr>
+                            <th>Skill</th>
+                            <th>Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Python</td><td>Advanced</td></tr>
+                        <tr><td>JavaScript</td><td>Intermediate</td></tr>
+                        <tr><td>HTML/CSS</td><td>Basic</td></tr>
+                        <tr><td>Git</td><td>Basic</td></tr>
+                        <tr><td>Excel</td><td>Basic</td></tr>
+                        <tr><td>SQL</td><td>Intermediate</td></tr>
+                        <tr><td>Ruby</td><td>Basic</td></tr>
+                        <tr><td>English</td><td>Advanced</td></tr>
+                        <tr><td>Spanish</td><td>Native</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="d-flex flex-column flex-sm-row align-items-sm-center gap-3">
+                <p id="dynamicText" class="mb-0 fw-semibold">Message: Press the button to change this text.</p>
+                <button id="changeTextButton" class="btn btn-primary">Change Message</button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const changeTextButton = document.getElementById("changeTextButton");
+            const dynamicText = document.getElementById("dynamicText");
+
+            if (changeTextButton && dynamicText) {
+                changeTextButton.addEventListener("click", () => {
+                    dynamicText.textContent = "Message: Button pressed successfully.";
+                });
+            }
+        });
+</script>

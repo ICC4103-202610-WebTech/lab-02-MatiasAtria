@@ -1,3 +1,13 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css");
+
+:root {
+	--bs-body-bg: #141017;
+	--bs-body-color: #C86BFF;
+	--bs-link-color: #D28BFF;
+	--bs-link-hover-color: #E7C7FF;
+	--bs-border-color: #3b2b48;
+}
+
 body {
 	font-family: "Nunito", "Trebuchet MS", sans-serif;
 	background-color: #141017;
@@ -13,6 +23,26 @@ h2 {
 
 a {
 	color: #D28BFF;
+}
+
+.card {
+	background-color: #1b1521;
+	border: 1px solid #3b2b48;
+}
+
+.list-group-item {
+	border-color: #3b2b48;
+}
+
+.btn-primary {
+	background-color: #5d2f7a;
+	border-color: #7a43a0;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+	background-color: #704091;
+	border-color: #965cc0;
 }
 
 table {

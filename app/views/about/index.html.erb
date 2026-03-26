@@ -1,5 +1,5 @@
 <main class="container py-5">
-    <section class="card shadow-lg border-0">
+    <section class="card shadow-lg border-0 text-light">
         <div class="card-body p-4 p-md-5">
             <h1 class="display-6 fw-bold mb-4">Personal Information</h1>
 
@@ -27,15 +27,10 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td>Python</td><td>Advanced</td></tr>
-                        <tr><td>JavaScript</td><td>Intermediate</td></tr>
-                        <tr><td>HTML/CSS</td><td>Basic</td></tr>
-                        <tr><td>Git</td><td>Basic</td></tr>
-                        <tr><td>Excel</td><td>Basic</td></tr>
-                        <tr><td>SQL</td><td>Intermediate</td></tr>
-                        <tr><td>Ruby</td><td>Basic</td></tr>
-                        <tr><td>English</td><td>Advanced</td></tr>
-                        <tr><td>Spanish</td><td>Native</td></tr>
+                        <% skills = [["Python", "Advanced"], ["JavaScript", "Intermediate"], ["HTML/CSS", "Basic"], ["Git", "Basic"], ["Excel", "Basic"], ["SQL", "Intermediate"], ["Ruby", "Basic"], ["English", "Advanced"], ["Spanish", "Native"]] %>
+                        <% skills.each do |skill, level| %>
+                            <tr><td><%= skill %></td><td><%= level %></td></tr>
+                        <% end %>
                     </tbody>
                 </table>
             </div>
